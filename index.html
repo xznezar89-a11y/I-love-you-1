@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="رسالة حب تفاعلية ورائعة">
+    <title>إليكِ</title>
+    <!-- أيقونة الموقع (Favicon) وصورة المشاركة -->
+    <link rel="icon" href="https://raw.githubusercontent.com/iamcal/emoji-data/master/img-apple-160/2764-fe0f.png" type="image/png">
+    <meta property="og:image" content="https://raw.githubusercontent.com/iamcal/emoji-data/master/img-apple-160/2764-fe0f.png">
+    <!-- استيراد خطوط عربية فاخرة -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&family=Amiri:ital@1&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- توقيع المصمم في الزاوية العلوية اليمنى مزخرف ومطوّر -->
+    <div class="designer-signature">
+        <span class="sig-text">Designed with <span class="sig-heart">♥</span> by</span>
+        <span class="sig-name">𝓝𝓮𝔃𝓪𝓻 𝓞𝓽𝓶𝓪𝓷</span>
+    </div>
+
+    <!-- القمر المضيء في الخلفية -->
+    <div class="moon">
+        <span class="moon-text">You</span>
+    </div>
+
+    <div class="container">
+        <!-- زر الزجاج المضيء -->
+        <button id="showHeartBtn" class="glass-btn">
+            <span class="btn-text">اضغطي هنا</span>
+        </button>
+
+        <!-- منصة المشهد الرئيسي: القلب والنص -->
+        <div id="heartStage" class="heart-stage hidden">
+            <!-- القلب المركزي -->
+            <div class="heart-wrapper">
+                <svg class="main-heart" viewBox="0 0 32 29.6">
+                    <defs>
+                        <linearGradient id="heart-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#ff0000" />
+                            <stop offset="100%" stop-color="#cc0000" />
+                        </linearGradient>
+                        <linearGradient id="shiny-glare" x1="0%" y1="0%" x2="40%" y2="100%">
+                            <stop offset="0%" stop-color="rgba(255,255,255,0.7)" />
+                            <stop offset="80%" stop-color="rgba(255,255,255,0)" />
+                        </linearGradient>
+                    </defs>
+                    <path class="main-heart-path" pathLength="100" fill="url(#heart-gradient)" d="M23.6,0c-3.4,0-6.3,2.7-7.6,5.6C14.7,2.7,11.8,0,8.4,0C3.8,0,0,3.8,0,8.4c0,9.4,9.5,11.9,16,21.2c6.1-9.3,16-12.1,16-21.2C32,3.8,28.2,0,23.6,0z"/>
+                    <!-- لمسة اللمعة الزجاجية الواقعية (Juicy reflection) -->
+                    <path class="heart-gleam" fill="url(#shiny-glare)" d="M23.6,0c-3.4,0-6.3,2.7-7.6,5.6C14.7,2.7,11.8,0,8.4,0C3.8,0,0,3.8,0,8.4c0,9.4,9.5,11.9,16,21.2c6.1-9.3,16-12.1,16-21.2C32,3.8,28.2,0,23.6,0z" transform="scale(0.85) translate(2, 2.5)" opacity="0"/>
+                </svg>
+            </div>
+            <!-- رسالة رومانسية أنيقة وفخمة -->
+            <h1 class="love-text"><span class="text-gradient">I love you</span></h1>
+        </div>
+    </div>
+
+    <!-- حاوية لجزئيات القلوب المتطايرة -->
+    <div id="particles" class="particles-container"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
